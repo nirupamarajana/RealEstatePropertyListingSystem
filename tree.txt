@@ -1,0 +1,40 @@
+
+C:\Users\Admin\Documents\Projects\RealEstatePropertyListingSystem
+├── backend
+|  ├── package-lock.json
+|  ├── package.json
+|  └── server.js
+├── docs
+├── frontend
+|  └── vite-project
+|     ├── eslint.config.js
+|     ├── index.html
+|     ├── package-lock.json
+|     ├── package.json
+|     ├── postcss.config.js
+|     ├── public
+|     |  ├── dashbordimg.jpg
+|     |  ├── H1.jpg
+|     |  ├── IMG.jpg
+|     |  └── vite.svg
+|     ├── README.md
+|     ├── src
+|     |  ├── App.css
+|     |  ├── App.jsx
+|     |  ├── assets
+|     |  ├── components
+|     |  ├── index.css
+|     |  ├── main.jsx
+|     |  └── pages
+|     ├── tailwind.config.js
+|     └── vite.config.js
+├── project-tree.txt
+├── README.md
+└── tree.txt
+
+directory: 305 file: 524
+
+ignored: directory (5)
+
+
+[2K[1G

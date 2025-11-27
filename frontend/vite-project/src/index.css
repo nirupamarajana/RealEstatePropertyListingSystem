@@ -1,0 +1,54 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+/* Global Styles for Real Estate App */
+
+
+
+
+/* Reset */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f8f9fa;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background: #343a40;
+  color: white;
+  position: fixed;
+  padding-top: 20px;
+}
+
+.sidebar a {
+  color: white;
+  padding: 12px 20px;
+  display: block;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  background: #495057;
+  color: #ffc107;
+}
+
+/* Dashboard cards */
+.card-custom {
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card-custom:hover {
+  transform: translateY(-5px);
+}
+
+/* Navbar */
+.topbar {
+  background: white;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  margin-left: 260px;
+}
